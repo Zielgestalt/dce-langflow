@@ -1,8 +1,10 @@
 FROM langflowai/langflow:latest
 
-# System-Dependencies für Docling (OCR, PDF-Verarbeitung)
 USER root
+
+# System-Dependencies für Docling + Build-Tools für Kompilierung
 RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
     libgl1 \
     libglib2.0-0 \
     tesseract-ocr \
